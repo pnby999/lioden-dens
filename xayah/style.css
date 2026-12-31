@@ -181,7 +181,7 @@ small, .small { font-size: 15px !important; color: inherit !important; }
 #pageContainer { position: static; }
 .container.main { margin-top: 14px !important; padding-bottom: calc(min(59vw, 1000px) - 240px); }
 #pageContainer, #pageSidebar { padding-top: 8px !important; }
-a, a:visited { color: var(--link) !important; text-decoration: none !important; border: 0 !important; }
+a { color: var(--link) !important; text-decoration: none !important; border: 0 !important; }
 a:hover { color: var(--over) !important; }
 ::selection { background: #c22fb4; color: #fff; }
 hr, .sidebar hr { border: 0 !important; height: 34px; margin: 6px auto !important; background: var(--line) 50% 50% / 262px auto no-repeat; }
@@ -229,6 +229,7 @@ h2, h3, .h3 { color: var(--ink) !important; font-family: var(--head) !important;
 #pageContainer > center > .dynastycollection { order: 10; }
 #pageContainer > center > #fraProfileContent { order: 0; text-align: left; }
 #pageContainer > center > .feature, #pageContainer > center > .alert { order: 1; }
+div.left:has(> a[href*="account-settings"]) { background: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; text-align: left !important; font-size: 19px; }
 .alert, .alert-info, .alert-success, .alert-warning, .alert-danger, .well, .feature { background: none !important; color: var(--ink) !important; border: 0 !important; box-shadow: none !important; text-shadow: var(--shade) !important; padding: 0 !important; margin: 26px 0 0 !important; width: auto !important; text-align: center; }
 
 .sg { position: relative; padding-top: calc(var(--u) * 1290 - 270px); }
@@ -326,7 +327,7 @@ h2, h3, .h3 { color: var(--ink) !important; font-family: var(--head) !important;
 #player hr { display: none; }
 #player td.top .floatright { font-size: 23px !important; padding-top: 11px; color: var(--soft) !important; }
 #player .xlarge { margin-top: 18px; }
-#about::before { content: ""; position: absolute; z-index: -1; left: -6px; right: -6px; top: 318px; bottom: 0; border-style: solid; border-width: 135px 60px 330px; border-image: var(--cloak) 135 60 330 fill / 135px 60px 330px stretch; }
+#about::before { content: ""; position: absolute; z-index: -1; left: -6px; right: -6px; top: 318px; bottom: 0; -webkit-mask: linear-gradient(90deg, transparent, #000 44px calc(100% - 44px), transparent); mask: linear-gradient(90deg, transparent, #000 44px calc(100% - 44px), transparent); border-style: solid; border-width: 135px 60px 330px; border-image: var(--cloak) 135 60 330 fill / 135px 60px 330px stretch; }
 #about > tbody > tr.right::before { content: ""; position: absolute; z-index: 3; left: 0; right: 0; top: 256px; height: 150px; background: var(--brooch) 50% 50% / contain no-repeat; pointer-events: none; }
 #about td.top { background: none !important; text-align: center; padding: 0 0 20px !important; }
 #about td.top * { text-align: center !important; }
@@ -416,6 +417,7 @@ div.clear[style*="dashed"] { border: 0 !important; }
 input[type=text], input[type=search], input:not([type]), select, textarea, .form-control { background: var(--field) !important; border: 0 !important; border-radius: 0 !important; color: var(--ink) !important; box-shadow: none !important; }
 select option { background: var(--menu); color: var(--ink); }
 input::placeholder { color: var(--soft) !important; opacity: 1; }
+.footer a:hover, a.btn:hover, a.button:hover { color: #fff !important; }
 .footer img { filter: invert(1); }
 .footer, .footer *, .footer.white { background: transparent !important; color: #f4edff !important; text-shadow: 0 1px 3px #0b0720, 0 0 10px #0b0720 !important; }
 
@@ -425,6 +427,7 @@ input[type=text], input[type=search], input:not([type]), textarea { cursor: text
 html:has(#fra_chatContainer) { background: transparent !important; }
 body:has(> #fra_chatContainer) { font-size: 14px; background: none !important; } body:has(> #fra_chatContainer)::before, body:has(> #fra_chatContainer)::after { display: none; }
 #fra_chatContainer button#label_currentChannel { font-size: 15px; }
+#fra_chatContainer a:not(.s-chat-message a, #chatMessagePinned a, .btn) { color: #fff !important; text-shadow: 0 0 2px #0b0720, 0 0 3px #0b0720, 0 0 6px #0b0720 !important; }
 #fra_chatContainer #chatMessageContainer { border: 0 !important; border-radius: 0 !important; background: #120a30 !important; }
 #fra_chatContainer .s-chat-message { color: var(--ink) !important; border-color: transparent !important; padding-left: 8px !important; }
 #fra_chatContainer .s-chat-message:nth-child(odd) { background: #1b1044 !important; } #fra_chatContainer .s-chat-message:nth-child(even) { background: #120a30 !important; }
